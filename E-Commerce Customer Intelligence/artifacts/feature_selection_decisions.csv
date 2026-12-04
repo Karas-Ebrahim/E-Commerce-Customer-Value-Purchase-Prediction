@@ -1,0 +1,12 @@
+feature,decision,repeats,reason
+historical_max_order_value,Drop,historical_total_merchandise_value / historical_avg_order_value,Same value as the total for 97% of customers (one order); r about 0.99.
+historical_min_order_value,Drop,historical_total_merchandise_value / historical_avg_order_value,Same reason as the maximum; r about 0.97 to 0.99.
+historical_total_payment_value,Drop,historical_total_merchandise_value,Payment is merchandise plus freight; r about 0.997.
+historical_avg_payment_per_order,Drop,historical_avg_order_value,Average payment per order is the average order value plus freight; r about 0.997.
+historical_avg_freight,Drop,historical_total_freight,r about 0.97; the total has the stronger relationship with the target.
+historical_min_review_score,Drop,historical_avg_review_score,r about 0.996; most customers have a single review.
+days_since_first_order,Drop,recency_days,r about 0.99; recency has the stronger relationship with the target.
+historical_max_installments,Drop,historical_avg_installments,r about 0.997 (Spearman 0.999).
+historical_avg_order_value,Keep,-,"r about 0.99 with the total, but it differs for repeat customers (basket size versus lifetime spend); also useful for the dashboard."
+historical_avg_item_price,Keep,-,"r about 0.92 with order value, still distinct (price per item)."
+historical_total_items,Keep,-,"r about 0.90 with items per order, but among the strongest target relationships."
