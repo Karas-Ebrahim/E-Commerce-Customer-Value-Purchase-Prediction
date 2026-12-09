@@ -1,55 +1,3 @@
-# E-Commerce Customer Intelligence: Python dependencies
-# Minimum versions were tested with Python 3.12; newer versions should work.
-
-# Packages of the original project that are used only by the notebooks and the PostgreSQL layer.
-# These are the ORIGINAL lines of requirements.txt, unchanged. They were NOT installed or tested together with
-# the dashboard pins, so they are kept as minimum versions. If pip reports a conflict (for example a profiling
-# package that does not support pandas 3 yet), use a separate virtual environment for the notebooks.
-
-# Install with:  pip install -r requirements.txt
-
-# --- Data and analysis ---
-pandas>=2.2
-numpy>=1.26
-scipy>=1.11
-matplotlib>=3.8
-seaborn>=0.13
-
-# --- Preprocessing and modeling ---
-scikit-learn>=1.4
-category_encoders>=2.6
-joblib>=1.3
-
-# --- Database layer (PostgreSQL) ---
-sqlalchemy>=2.0
-psycopg[binary]>=3.1
-python-dotenv>=1.0
-
-# --- Automated profiling ---
-ydata-profiling>=4.6
-pillow>=10.0
-
-# --- Notebooks ---
-ipykernel>=6.29
-ipython>=8.0
-
-# --- Added by the next stages (uncomment or edit when they are built) ---
-# mlflow            # experiment tracking
-# fastapi           # prediction API
-# uvicorn           # API server
-# streamlit         # dashboard
-# plotly            # dashboard charts
-
-
-
-# E-Commerce Customer Intelligence: pinned dependencies for the dashboard, the model and the tests.
-# Every version below was installed together in one environment (Python 3.14.5) and used to run the
-# full test suite (tests/) and the real Streamlit app. Nothing is pinned on assumption.
-
-# scikit-learn MUST stay at 1.9.1: the trained model (models/final_model_random_forest.joblib) was saved with
-# 1.9.1 and scikit-learn pickles are not guaranteed to load on other releases. The app refuses to load the
-# model with a different major.minor version and says so on the Model Predictions page.
-
 # --- Dashboard ---
 streamlit>=1.68.0
 plotly>=7.2.0
@@ -60,9 +8,9 @@ numpy>=2.5.4
 scipy>=1.18.1
 
 # --- Model and preprocessing ---
-scikit-learn>=1.9.1
+scikit-learn==1.9.1
 joblib>=1.6.0
-category_encoders>=2.13.0     # only needed by src/data.py and the encoder test, not by the dashboard pages
+category_encoders>=2.13.0
 
 # --- Tests ---
 pytest>=9.2.0
