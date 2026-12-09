@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parents[1]
 
 DATA_DIR = ROOT_DIR / "data"
-RAW_DIR = DATA_DIR / "raw" / "CSVs"                      # the 9 original Olist files
+RAW_DIR = DATA_DIR / "raw" / "csv"                       # the 9 original Olist files (folder name is lowercase "csv" in the repo)
 UNPROCESSED_PATH = DATA_DIR / "unprocessed" / "customer_value_regression_dataset.csv"   # SQL output
 PROCESSED_PATH = DATA_DIR / "processed" / "customer_value_processed.csv"                # EDA output
 
@@ -93,3 +93,20 @@ ZERO_COLS = [
 ]
 
 BINARY_COLS = [HAS_REVIEW_COL]
+
+# --------------------------------------------------------------------------
+# RFM segmentation (historical analytics, independent of the ML prediction cutoff)
+# --------------------------------------------------------------------------
+RFM_REFERENCE_DATE = "2018-09-01"          # recency is measured up to this date
+RFM_OUTPUT_PATH = ARTIFACTS_DIR / "rfm_customers.csv"
+RFM_SEGMENT_SUMMARY_PATH = ARTIFACTS_DIR / "rfm_segment_summary.csv"
+RFM_THRESHOLDS_PATH = ARTIFACTS_DIR / "rfm_score_thresholds.csv"
+
+# --------------------------------------------------------------------------
+# Trained model (produced by notebooks/modeling/05_modeling.ipynb; do NOT retrain)
+# --------------------------------------------------------------------------
+MODELS_DIR = ROOT_DIR / "models"
+MODEL_PATH = MODELS_DIR / "final_model_random_forest.joblib"
+MODEL_INFO_PATH = ARTIFACTS_DIR / "models.json"
+MODEL_COMPARISON_PATH = ARTIFACTS_DIR / "model_comparison.csv"
+
