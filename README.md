@@ -5,7 +5,6 @@ An end-to-end Data Science project that turns real-world e-commerce transaction 
 The project is based on the **Olist Brazilian E-Commerce Public Dataset**, which is provided as multiple related CSV tables covering customers, orders, products, payments, reviews, sellers, and related information:
 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce.
 
-Live Interactive Dashboard: https://e-commerce-customer-value-purchase-prediction.streamlit.app/
 ---
 
 ## 🎯 Business Problem
