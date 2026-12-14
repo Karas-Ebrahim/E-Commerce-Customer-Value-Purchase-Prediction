@@ -593,11 +593,8 @@ Task ownership identifies each member's primary responsibility; it does not mean
 ## 📚 Project Documents
 
 - [Project Documentation (PDF)](Project%20Documentation.pdf)
-- [Project Presentation (PPTX)](ECommerce_Customer_Value_Presentation.pptx)
+- [Project Presentation (PDF)](Presentation.pdf)
 - [Project Infographic](Project%20Infographic.png)
-- [Dashboard documentation](dashboard/README.md)
-- [Dashboard changes](dashboard/CHANGES.md)
-- [Dashboard test results](dashboard/TEST_RESULTS.md)
 
 ---
 
